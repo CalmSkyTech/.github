@@ -16,6 +16,7 @@ Open an issue with the feature form. Describe the problem you are trying to solv
 2. Keep the change small and focused. One concern per pull request.
 3. Add or update tests when behavior changes, and make sure the existing tests pass.
 4. Fill in the pull request template.
+5. Read our [AI usage policy](https://github.com/CalmSkyTech/.github/blob/main/AI_POLICY.md) and disclose any AI use in the pull request.
 
 We review in the open and aim to reply within a week. We may decline changes that do not fit the scope of a tool, and we will say why.
 
